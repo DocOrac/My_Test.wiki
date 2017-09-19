@@ -1,1 +1,1 @@
-Third Page  [Home|Home]
+Third Page  [[Home|Home]]
